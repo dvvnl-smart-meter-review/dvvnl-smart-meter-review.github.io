@@ -323,3 +323,67 @@ data_date,category,amisp,installed,installed_ftd
 2026-12-04,Government Connection,GMR,13849,117
 2026-12-04,Industrial,GENUS,2392,38
 2026-12-04,Industrial,GMR,14334,14
+2026-12-05,Commercial,GENUS,52045,-7
+2026-12-05,Commercial,GMR,116919,41
+2026-12-05,Government Connection,GENUS,10692,-1
+2026-12-05,Government Connection,GMR,13960,111
+2026-12-05,Industrial,GENUS,2392,0
+2026-12-05,Industrial,GMR,14340,6
+2026-12-06,Commercial,GENUS,52076,24
+2026-12-06,Commercial,GMR,117005,127
+2026-12-06,Government Connection,GENUS,10693,0
+2026-12-06,Government Connection,GMR,13987,138
+2026-12-06,Industrial,GENUS,2392,0
+2026-12-06,Industrial,GMR,14342,8
+2026-12-07,Commercial,GENUS,52156,80
+2026-12-07,Commercial,GMR,117115,110
+2026-12-07,Government Connection,GENUS,10728,35
+2026-12-07,Government Connection,GMR,14109,122
+2026-12-07,Industrial,GENUS,2398,6
+2026-12-07,Industrial,GMR,14351,9
+2026-12-08,Commercial,GENUS,52155,-1
+2026-12-08,Commercial,GMR,117150,35
+2026-12-08,Government Connection,GENUS,10727,-1
+2026-12-08,Government Connection,GMR,14196,87
+2026-12-08,Industrial,GENUS,2398,0
+2026-12-08,Industrial,GMR,14366,15
+2026-12-09,Commercial,GENUS,52193,38
+2026-12-09,Commercial,GMR,117247,97
+2026-12-09,Government Connection,GENUS,10762,35
+2026-12-09,Government Connection,GMR,14267,71
+2026-12-09,Industrial,GENUS,2402,4
+2026-12-09,Industrial,GMR,14371,5
+2026-12-10,Commercial,GENUS,52197,4
+2026-12-10,Commercial,GMR,117315,68
+2026-12-10,Government Connection,GENUS,10761,-1
+2026-12-10,Government Connection,GMR,14328,61
+2026-12-10,Industrial,GENUS,2403,1
+2026-12-10,Industrial,GMR,14392,21
+2026-12-12,Commercial,GENUS,52387,190
+2026-12-12,Commercial,GMR,117625,310
+2026-12-12,Government Connection,GENUS,10915,154
+2026-12-12,Government Connection,GMR,14446,118
+2026-12-12,Industrial,GENUS,2421,18
+2026-12-12,Industrial,GMR,14421,29
+2026-12-13,Commercial,GENUS,52387,0
+2026-12-13,Commercial,GMR,117635,10
+2026-12-13,Government Connection,GENUS,10915,0
+2026-12-13,Government Connection,GMR,14464,18
+2026-12-13,Industrial,GENUS,2421,0
+2026-12-13,Industrial,GMR,14422,1
+2026-12-14,Commercial,GENUS,52388,1
+2026-12-14,Commercial,GMR,117741,106
+2026-12-14,Industrial,GENUS,2421,0
+2026-12-14,Industrial,GMR,14431,9
+2026-12-15,Commercial,GENUS,52449,61
+2026-12-15,Commercial,GMR,117910,169
+2026-12-15,Government Connection,GENUS,10926,26
+2026-12-15,Government Connection,GMR,14580,75
+2026-12-15,Industrial,GENUS,2424,3
+2026-12-15,Industrial,GMR,14446,15
+2026-12-16,Commercial,GENUS,52471,22
+2026-12-16,Commercial,GMR,117987,77
+2026-12-16,Government Connection,GENUS,10974,48
+2026-12-16,Government Connection,GMR,14633,53
+2026-12-16,Industrial,GENUS,2427,3
+2026-12-16,Industrial,GMR,14459,13
